@@ -1,0 +1,94 @@
+PRIVACY POLICY
+Meta Marketing API Application
+Shady Side Academy — Internal Use Only
+Effective Date: January 1, 2026
+
+1. Overview
+Shady Side Academy ("the School," "we," "us," or "our") operates a developer application that connects to the Meta Marketing API solely for internal administrative purposes. This Privacy Policy describes how that application collects, uses, stores, and protects data obtained through Meta’s platform.
+This application is not a public-facing product. Access is restricted to authorized school staff members.
+
+2. Who This Policy Applies To
+This policy applies to all school staff who use or administer the Meta Marketing API application, including but not limited to:
+•	Marketing and communications staff
+•	Administrative staff
+•	IT and technology staff
+•	Any other authorized personnel granted access by the school administration
+This application is not intended for use by students, parents, guardians, or members of the general public.
+
+3. Data We Access
+Through the Meta Marketing API, this application accesses the following categories of data on behalf of the School’s authorized Meta Business accounts:
+3.1 Advertising Data
+•	Ad account information (account names, IDs, billing summaries)
+•	Campaign names, structures, budgets, and scheduling
+•	Ad performance metrics (impressions, reach, clicks, conversions, cost data)
+•	Audience targeting configurations (no personally identifiable student data is used for targeting)
+•	Creative assets associated with school advertising campaigns
+3.2 Page and Social Data
+•	Facebook and Instagram Page names, IDs, and profile information
+•	Page post performance metrics (reach, engagement, impressions)
+•	Audience insights at an aggregated, non-identifiable level
+•	Follower demographics reported in aggregate by Meta (age ranges, geographic regions, interests)
+We do not access, collect, or store any personally identifiable information about individual members of the public, students, or parents through this application.
+
+4. How We Use This Data
+Data accessed through this application is used exclusively for the following internal school purposes:
+•	Monitoring and evaluating the performance of the School’s paid advertising campaigns
+•	Preparing internal reports and presentations for school leadership and board review
+•	Optimizing ad spend and campaign strategy across school programs and initiatives
+•	Reviewing and managing the School’s social media presence on Meta platforms
+•	Supporting communications and marketing staff workflows
+We do not use this data for any commercial purpose, and we do not sell, lease, or monetize any data obtained through the Meta Marketing API.
+
+5. Data Storage and Security
+The School takes the security of Meta platform data seriously. The following measures are in place:
+5.1 Storage
+•	Data pulled from the Meta Marketing API may be stored in internal school systems, including secure databases and administrative dashboards accessible only to authorized staff.
+•	No API data is stored on personal devices or non-school-managed systems.
+•	Exported reports containing Meta data are stored on school-managed drives with access controls.
+5.2 Access Controls
+•	Access to this application is limited to authorized staff with a verified school account.
+•	User access is reviewed periodically and revoked promptly upon staff departure or role change.
+•	Application credentials (API tokens, access tokens) are stored securely and never shared externally.
+5.3 Security Practices
+•	Access tokens are stored using industry-standard encryption practices.
+•	The application uses HTTPS for all API communications.
+•	The School regularly reviews application permissions to ensure only necessary access is maintained.
+
+6. Data Sharing
+We do not sell, trade, or otherwise transfer Meta platform data to outside parties. Data accessed through this application may be shared only in the following limited circumstances:
+•	With school leadership, administrators, or board members as part of internal reporting
+•	With third-party contractors or service providers (e.g., a marketing agency) who assist the School and are bound by confidentiality obligations
+•	As required by law, regulation, or valid legal process
+Any third party receiving access to this application or its data must agree to use it solely for purposes authorized by the School and in compliance with Meta’s Platform Terms and Developer Policies.
+
+7. Data Retention
+The School retains Meta Marketing API data only as long as necessary for the internal purposes described above. In general:
+•	Campaign performance reports are retained in line with the School’s standard records retention schedule.
+•	Access tokens and API credentials are rotated or deleted when no longer needed.
+•	Upon decommissioning of this application, all stored API data will be securely deleted.
+
+8. Compliance with Meta Platform Policies
+This application is operated in compliance with Meta’s Platform Terms (https://developers.facebook.com/terms) and Developer Policies (https://developers.facebook.com/policy). Specifically:
+•	Data obtained from the Meta Marketing API is used only for the purposes for which it was granted.
+•	We do not use Meta data to create profiles of individual users or to target individuals outside of Meta’s own advertising tools.
+•	We do not transfer Meta data to data brokers or use it for surveillance purposes.
+•	We respond promptly to any data deletion requests or enforcement actions from Meta.
+
+9. Children’s Privacy
+Although this is a K–12 school, this application does not collect any personal data from students or minors. The application interfaces solely with the School’s Meta Business accounts and advertising data, which does not include student information.
+The School complies with the Children’s Online Privacy Protection Act (COPPA) and the Family Educational Rights and Privacy Act (FERPA) and will not use this application in any manner that would implicate those laws.
+
+10. Questions and Contact Information
+If you have questions about this Privacy Policy or the School’s use of the Meta Marketing API, please contact:
+Tim Winner
+Shady Side Academy
+423 Fox Chapel Road, Pittsburgh, PA, 15238
+Email: twinner@shadysideacademy.org
+Phone: 412-447-2225
+
+11. Updates to This Policy
+The School may update this Privacy Policy from time to time to reflect changes in our practices, technology requirements, or legal obligations. Updated versions will be shared with authorized application users and posted to the internal staff portal.
+Continued use of this application after a policy update constitutes acceptance of the revised terms.
+
+Last Updated: May 5, 2026
+Shady Side Academy — Internal Use Only — Not for Public Distribution
